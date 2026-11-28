@@ -14,7 +14,7 @@ const Footer = () => {
           <div>
             <h3 className="text-2xl font-bold text-white mb-4">Nagaraj</h3>
             <p className="text-gray-400 text-sm mb-4">
-              Final Year Information Science Engineering student passionate about building innovative software solutions.
+              Information Science Engineering graduate and Software Engineer Apprentice, passionate about building innovative software solutions.
             </p>
             <div className="flex gap-4">
               <a

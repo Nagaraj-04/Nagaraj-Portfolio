@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, Send } from 'lucide-react';
+import { Mail, MapPin, Phone, Github, Linkedin } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -10,7 +10,7 @@ const Contact = () => {
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6"></div>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            I'm currently looking for software development opportunities. Feel free to reach out if you'd like to connect!
+            I'm currently looking for full-time software development roles. Feel free to reach out if you'd like to connect!
           </p>
         </div>
 
@@ -25,7 +25,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-gray-400 text-sm mb-1">Email</p>
-                    <a href="mailto:nagaraj@example.com" className="text-white hover:text-blue-400 transition-colors">
+                    <a href="mailto:nagaraj666444@gmail.com" className="text-white hover:text-blue-400 transition-colors">
                       nagaraj666444@gmail.com
                     </a>
                   </div>
@@ -37,7 +37,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-gray-400 text-sm mb-1">Phone</p>
-                    <a href="tel:+919876543210" className="text-white hover:text-purple-400 transition-colors">
+                    <a href="tel:+919353640031" className="text-white hover:text-purple-400 transition-colors">
                       +91 9353640031
                     </a>
                   </div>
@@ -58,71 +58,48 @@ const Contact = () => {
             <div className="bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-2xl p-6 border border-gray-700">
               <h4 className="text-lg font-semibold text-white mb-3">Open to Opportunities</h4>
               <p className="text-gray-400 text-sm">
-                I'm actively seeking full-time software development roles and internship opportunities.
+                I'm actively seeking full-time software development roles.
                 Looking forward to contributing to innovative projects and learning from experienced teams.
               </p>
             </div>
           </div>
 
           <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
-            <h3 className="text-2xl font-bold text-white mb-6">Send a Message</h3>
-            <form className="space-y-4">
-              <div>
-                <label htmlFor="name" className="block text-gray-300 mb-2 text-sm">
-                  Your Name
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 transition-colors"
-                  placeholder="John Doe"
-                />
-              </div>
-
-              <div>
-                <label htmlFor="email" className="block text-gray-300 mb-2 text-sm">
-                  Your Email
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 transition-colors"
-                  placeholder="john@example.com"
-                />
-              </div>
-
-              <div>
-                <label htmlFor="subject" className="block text-gray-300 mb-2 text-sm">
-                  Subject
-                </label>
-                <input
-                  type="text"
-                  id="subject"
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 transition-colors"
-                  placeholder="Project Discussion"
-                />
-              </div>
-
-              <div>
-                <label htmlFor="message" className="block text-gray-300 mb-2 text-sm">
-                  Message
-                </label>
-                <textarea
-                  id="message"
-                  rows={4}
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 transition-colors resize-none"
-                  placeholder="Your message here..."
-                ></textarea>
-              </div>
-
-              <button
-                type="submit"
-                className="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-semibold hover:opacity-90 transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2"
+            <h3 className="text-2xl font-bold text-white mb-6">Reach Me Directly</h3>
+            <div className="space-y-4">
+              <a
+                href="mailto:nagaraj666444@gmail.com"
+                className="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-semibold hover:opacity-90 transition-all duration-300 flex items-center justify-center gap-2"
               >
-                Send Message
-                <Send size={18} />
-              </button>
-            </form>
+                <Mail size={18} />
+                Email Me
+              </a>
+              <a
+                href="tel:+919353640031"
+                className="w-full px-6 py-3 bg-gray-900 text-white rounded-lg font-semibold border border-gray-700 hover:border-gray-500 transition-all duration-300 flex items-center justify-center gap-2"
+              >
+                <Phone size={18} />
+                Call +91 9353640031
+              </a>
+              <a
+                href="https://www.linkedin.com/in/nagaraj-m-396bb3304"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full px-6 py-3 bg-gray-900 text-white rounded-lg font-semibold border border-gray-700 hover:border-gray-500 transition-all duration-300 flex items-center justify-center gap-2"
+              >
+                <Linkedin size={18} />
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/Nagaraj-04"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full px-6 py-3 bg-gray-900 text-white rounded-lg font-semibold border border-gray-700 hover:border-gray-500 transition-all duration-300 flex items-center justify-center gap-2"
+              >
+                <Github size={18} />
+                GitHub
+              </a>
+            </div>
           </div>
         </div>
       </div>

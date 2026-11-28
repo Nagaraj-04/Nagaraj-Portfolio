@@ -9,8 +9,8 @@ const Hero = () => {
 
   const roles = [
     'Full-Stack Developer',
-    'Information Science Student',
-    'Software Engineer',
+    'Software Engineer Apprentice',
+    'React and Node.js Developer',
     'Problem Solver'
   ];
 
@@ -61,10 +61,10 @@ const Hero = () => {
           </div>
 
           <p className="text-lg md:text-xl text-gray-300 mb-4 max-w-2xl mx-auto animate-fade-in-up">
-            Final Year Information Science Engineering Student
+            Information Science Engineering Graduate | Software Engineer Apprentice at Target
           </p>
           <p className="text-md text-gray-400 mb-8 animate-fade-in-up">
-            Dayananda Sagar College of Engineering, Bengaluru | CGPA: 8.8/10
+            Dayananda Sagar College of Engineering, Bengaluru | CGPA: 8.9/10
           </p>
 
           <div className="flex flex-wrap gap-4 justify-center mb-12 animate-fade-in-up">
@@ -75,7 +75,7 @@ const Hero = () => {
               Get In Touch
             </a>
             <a
-              href="/resume/NAGARAJ_RESUME4.pdf"
+              href="/resume/NAGARAJ_RESUME.pdf"
               download
               className="px-8 py-3 border-2 border-gray-600 text-gray-300 rounded-full font-semibold hover:bg-gray-800 hover:border-gray-500 transform transition-all duration-300 flex items-center gap-2"
             >

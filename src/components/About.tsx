@@ -14,8 +14,8 @@ const About = () => {
         <div className="max-w-4xl mx-auto">
           <div className="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-8 md:p-12 border border-gray-700 hover:border-gray-600 transition-all duration-300">
             <p className="text-lg text-gray-300 leading-relaxed mb-8">
-              Final Information Science Engineering student with practical experience in full-stack development and RESTful APIs,
-              passionate about building clean, scalable software and improving through hands-on learning.
+              Information Science Engineering graduate and Software Engineer Apprentice at Target, working with JavaScript, React, TypeScript, Kotlin and Micronaut.
+              I build full-stack applications and RESTful APIs, and care about clean, maintainable software.
             </p>
 
             <div className="grid md:grid-cols-3 gap-6">
@@ -62,8 +62,8 @@ const About = () => {
                   <h4 className="text-lg font-semibold text-white mb-3">Education</h4>
                   <p className="text-gray-300">B.E. in Information Science Engineering</p>
                   <p className="text-gray-400 text-sm">Dayananda Sagar College of Engineering</p>
-                  <p className="text-gray-400 text-sm">Bengaluru | CGPA: 8.8/10</p>
-                  <p className="text-gray-500 text-sm">Expected Graduation: 2026</p>
+                  <p className="text-gray-400 text-sm">Bengaluru | CGPA: 8.9/10</p>
+                  <p className="text-gray-500 text-sm">Nov 2022 - July 2026</p>
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-white mb-3">Coursework</h4>
